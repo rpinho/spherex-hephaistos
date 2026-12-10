@@ -1,0 +1,19 @@
+{
+  "target": "I",
+  "archive": "unwise_w2",
+  "url": "https://www.unwise.me/cutout_fits",
+  "query": {
+    "version": "allwise",
+    "ra": 144.97633095420218,
+    "dec": 7.007734824807429,
+    "size": 64,
+    "bands": 2,
+    "file_img_m": "on"
+  },
+  "utc": "2026-12-10T12:49:35.197065+00:00",
+  "members": [
+    "unwise-1449p075-w2-img-m.fits"
+  ],
+  "status": "ok",
+  "file": "catalogs/stage1/I_unwise_w2.tar.gz"
+}

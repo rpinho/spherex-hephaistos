@@ -1,0 +1,10 @@
+{
+  "target": "F",
+  "archive": "racs_dr1",
+  "url": "https://casda.csiro.au/casda_vo_tools/tap/sync",
+  "query": "SELECT * FROM AS110.racs_dr1_sources_galacticcut_v2021_08_v02 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',78.44380700836723,-25.186533585125726,0.011111111111111112))",
+  "utc": "2026-12-10T12:43:18.337249+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_racs_dr1.csv"
+}

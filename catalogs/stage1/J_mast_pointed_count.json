@@ -1,0 +1,11 @@
+{
+  "target": "J",
+  "archive": "mast_pointed_count",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+  "query": "SELECT COUNT(*) AS matches FROM ivoa.obscore WHERE obs_collection='JWST' AND s_ra BETWEEN 127.46907553053788 AND 128.66907553053787 AND s_dec BETWEEN 14.205141763449225 AND 15.205141763449225",
+  "utc": "2026-12-10T12:49:36.441738+00:00",
+  "matches": 0,
+  "rows": 1,
+  "status": "ok",
+  "file": "catalogs/stage1/J_mast_pointed_count.csv"
+}

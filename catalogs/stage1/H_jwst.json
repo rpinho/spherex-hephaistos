@@ -1,0 +1,9 @@
+{
+  "target": "H",
+  "archive": "jwst",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+  "query": "SELECT obs_collection,obs_id,instrument_name,t_min,t_max FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',354.0110955738231,-9.333449242901176),s_region) AND obs_collection='JWST'",
+  "utc": "2026-12-10T12:47:42.757953+00:00",
+  "status": "error",
+  "error": "HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=35)"
+}

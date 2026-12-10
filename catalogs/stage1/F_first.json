@@ -1,0 +1,16 @@
+{
+  "target": "F",
+  "archive": "first",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "query": {
+    "-source": "VIII/92/first14",
+    "-c": "78.44380700836723 -25.186533585125726",
+    "-c.rs": 30,
+    "-out.max": 1000,
+    "-out.all": 1
+  },
+  "utc": "2026-12-10T12:40:00.774033+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_first.csv"
+}

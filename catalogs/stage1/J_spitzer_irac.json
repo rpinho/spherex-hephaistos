@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "spitzer_irac",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync",
+  "query": "SELECT * FROM observations.mv_spitzer_irac_fdw WHERE 1=CONTAINS(POINT('ICRS',128.06907553053787,14.705141763449225),fov)",
+  "utc": "2026-12-10T12:49:39.429585+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_spitzer_irac.csv"
+}

@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "alma",
+  "url": "https://almascience.nrao.edu/tap/sync",
+  "query": "SELECT obs_id,proposal_id,band_list,s_ra,s_dec,t_min,t_max FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',128.06907553053787,14.705141763449225),s_region) ",
+  "utc": "2026-12-10T12:44:33.990286+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_alma.csv"
+}

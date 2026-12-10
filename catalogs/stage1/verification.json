@@ -1,0 +1,11 @@
+{
+  "summaries": 23,
+  "dipole_scans": 21,
+  "companion_band_means": 190,
+  "companion_band_means_total": 200,
+  "archival_requests": 293,
+  "archival_errors": 17,
+  "figures_verified_by_rerender": 2,
+  "report_verified_by_rerender": true,
+  "result": "pass"
+}

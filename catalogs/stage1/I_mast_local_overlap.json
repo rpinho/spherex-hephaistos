@@ -1,0 +1,9 @@
+{
+  "target": "I",
+  "archive": "mast_local_overlap",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+  "query": "SELECT COUNT(*) AS matches FROM ivoa.obscore WHERE obs_collection='JWST' AND s_ra BETWEEN 144.3763309542022 AND 145.57633095420218 AND s_dec BETWEEN 6.507734824807429 AND 7.507734824807429 AND 1=CONTAINS(POINT('ICRS',144.97633095420218,7.007734824807429),s_region)",
+  "utc": "2026-12-10T13:08:39.490542+00:00",
+  "status": "error",
+  "error": "ValueError: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n  xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\"\n  xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3\">\n  <DESCRIPTION>MAST VO TAP Service</DESCRIPTION>\n  <RESOURCE type=\"results\">\n  <INFO name=\"QUERY_STATUS\" value=\"ERROR\">\n  Exception translating ADQL: Unexpected issue translating non-geometry section of WHERE constraints: null\n  </INFO>\n  </RESOURCE>\n</VOTABLE>"
+}

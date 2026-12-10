@@ -1,0 +1,10 @@
+{
+  "target": "F",
+  "archive": "hsa_spectra",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync",
+  "query": "SELECT * FROM observations.mv_v_v_hsa_esasky_spectra_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',78.44380700836723,-25.186533585125726),fov)",
+  "utc": "2026-12-10T12:49:17.008510+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_hsa_spectra.csv"
+}

@@ -1,0 +1,13 @@
+{
+  "target": "H",
+  "archive": "atlas_rows",
+  "url": "https://irsa.ipac.caltech.edu/ibe/search/wise/allwise/p3am_cdd",
+  "query": {
+    "POS": "354.0110955738231,-9.333449242901176",
+    "INTERSECT": "CENTER"
+  },
+  "utc": "2026-12-10T12:33:50.654910+00:00",
+  "rows": 4,
+  "status": "ok",
+  "file": "catalogs/stage1/H_atlas_rows.csv"
+}

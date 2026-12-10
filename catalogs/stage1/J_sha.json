@@ -1,0 +1,15 @@
+{
+  "target": "J",
+  "archive": "sha",
+  "url": "https://sha.ipac.caltech.edu/applications/Spitzer/SHA/servlet/DataService",
+  "query": {
+    "RA": 128.06907553053787,
+    "DEC": 14.705141763449225,
+    "SIZE": 0.02,
+    "VERB": 3,
+    "DATASET": "ivo://irsa.ipac.spitzer.level2"
+  },
+  "utc": "2026-12-10T12:52:11.373321+00:00",
+  "status": "error",
+  "error": "404 Client Error:  for url: https://sha.ipac.caltech.edu/applications/Spitzer/SHA/servlet/DataService?RA=128.06907553053787&DEC=14.705141763449225&SIZE=0.02&VERB=3&DATASET=ivo%3A%2F%2Firsa.ipac.spitzer.level2"
+}

@@ -1,0 +1,10 @@
+{
+  "target": "I",
+  "archive": "spitzer",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT distinct obs_collection,instrument_name,obs_id,em_min,em_max FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',144.97633095420218,7.007734824807429),s_region) AND facility_name='Spitzer'",
+  "utc": "2026-12-10T12:43:17.953328+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/I_spitzer.csv"
+}

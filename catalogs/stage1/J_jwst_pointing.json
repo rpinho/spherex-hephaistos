@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "jwst_pointing",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+  "query": "SELECT obs_collection,obs_id,instrument_name,s_ra,s_dec,t_min,t_max FROM ivoa.obscore WHERE obs_collection='JWST' AND s_ra BETWEEN 127.46907553053788 AND 128.66907553053787 AND s_dec BETWEEN 14.205141763449225 AND 15.205141763449225",
+  "utc": "2026-12-10T13:08:41.964362+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_jwst_pointing.csv"
+}

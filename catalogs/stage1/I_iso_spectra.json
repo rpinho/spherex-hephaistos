@@ -1,0 +1,10 @@
+{
+  "target": "I",
+  "archive": "iso_spectra",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync",
+  "query": "SELECT * FROM observations.mv_iso_spectra_fdw WHERE 1=CONTAINS(POINT('ICRS',144.97633095420218,7.007734824807429),fov)",
+  "utc": "2026-12-10T13:04:02.467810+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/I_iso_spectra.csv"
+}

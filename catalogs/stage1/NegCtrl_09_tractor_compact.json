@@ -1,0 +1,10 @@
+{
+  "target": "NegCtrl_09",
+  "archive": "tractor_compact",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT ls_id,type,ra,dec,fitbits,fracflux_w1,fracflux_w2,fracflux_w3,fracflux_w4,flux_w1,flux_w2,flux_w3,flux_w4,flux_ivar_w1,flux_ivar_w2,flux_ivar_w3,flux_ivar_w4 FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,78.30732355608318,-24.810520991532258,0.006944444444444444)='t'",
+  "utc": "2026-12-10T12:56:33.101962+00:00",
+  "rows": 32,
+  "status": "ok",
+  "file": "catalogs/stage1/NegCtrl_09_tractor_compact.csv"
+}

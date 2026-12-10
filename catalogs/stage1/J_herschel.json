@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "herschel",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT distinct obs_collection,instrument_name,obs_id,em_min,em_max FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',128.06907553053787,14.705141763449225),s_region) AND facility_name='Herschel'",
+  "utc": "2026-12-10T12:45:14.427182+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_herschel.csv"
+}

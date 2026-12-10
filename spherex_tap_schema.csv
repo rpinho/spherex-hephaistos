@@ -1,0 +1,170 @@
+table_name,column_name,datatype,description
+spherex.artifact,planeid,char,foreign key: caom.plane.planeid
+spherex.artifact,artifactid,char,unique artifact identifier: 32-bit UUID
+spherex.artifact,uri,char,artifact access url
+spherex.artifact,producttype,char,"product type (e.g. science, calibration, auxiliary, preview, info)"
+spherex.artifact,releasetype,char,"release type (data, meta)"
+spherex.artifact,contenttype,char,artifact file type
+spherex.artifact,contentlength,long,artifact size in bytes
+spherex.artifact,contentchecksum,char,checksum of the content (URI of the form {algorithm}:{hex value})
+spherex.artifact,ipac_gid,int,IRSA access control identifier: group ID
+spherex.artifact,mission_id,int,IRSA access control identifier: mission ID
+spherex.artifact,ipac_pub_date,char,public release date (UTC)
+spherex.artifact,lastmodified,char,timestamp of last modification of this row
+spherex.obscore,obs_id,char,Observation ID
+spherex.obscore,obs_collection,char,Data collection
+spherex.obscore,s_ra,double,"Central right ascension, ICRS"
+spherex.obscore,s_dec,double,"Central declination, ICRS"
+spherex.obscore,energy_bandpassname,char,Band name
+spherex.obscore,em_min,double,Minimum wavelength (in meters)
+spherex.obscore,em_max,double,Maximum wavelength (in meters)
+spherex.obscore,t_min,double,Observation start time (in MJD)
+spherex.obscore,t_max,double,Observation end time (in MJD)
+spherex.obscore,t_exptime,double,Exposure time
+spherex.obscore,access_url,char,Data access URL
+spherex.obscore,access_format,char,MIME type of access_url
+spherex.obscore,dataproduct_type,char,"Data product type (e.g. image, spectrum, cube, measurements)"
+spherex.obscore,calib_level,short,"Calibration level (0, 1, 2, 3, 4)"
+spherex.obscore,target_name,char,SPHEREx target field
+spherex.obscore,obs_title,char,Description of observation
+spherex.obscore,facility_name,char,Telescope name
+spherex.obscore,instrument_name,char,Instrument name
+spherex.obscore,obs_creation_date,char,Data product creation date
+spherex.obscore,obs_creator_name,char,Data product creator
+spherex.obscore,obs_release_date,char,Public release date
+spherex.obscore,obs_publisher_did,char,"IVOA ID for the dataset, assigned by the publisher (IRSA)"
+spherex.obscore,publisher_id,char,IVOA ID for the publisher (IRSA)
+spherex.obscore,bib_reference,char,IRSA documentation landing page
+spherex.obscore,data_rights,char,"Data rights (Public, Secure, Proprietary)"
+spherex.obscore,s_fov,double,Field of view
+spherex.obscore,s_region,char,Sky region covered by the data product (ICRS)
+spherex.obscore,s_resolution,double,Spatial resolution
+spherex.obscore,s_xel1,long,Number of pixels along x-axis (NAXIS1)
+spherex.obscore,s_xel2,long,Number of pixels along y-axis (NAXIS2)
+spherex.obscore,s_ucd,char,"UCD for s_xel1/s_xel2 (pos or u,v data)"
+spherex.obscore,s_unit,char,"Units used for s_ra, s_dec"
+spherex.obscore,s_resolution_min,double,Minimum spatial resolution
+spherex.obscore,s_resolution_max,double,Maximum spatial resolution
+spherex.obscore,s_calib_status,char,Astrometric calibration status
+spherex.obscore,s_pixel_scale,double,Pixel size
+spherex.obscore,t_xel,long,Number of pixels along the time axis
+spherex.obscore,t_resolution,double,Resolution on the time axis
+spherex.obscore,em_xel,long,Number of pixels along the energy axis
+spherex.obscore,em_calib_status,char,Type of spectral coord calibration
+spherex.obscore,em_res_power,double,Spectral resolving power (R)
+spherex.obscore,pol_xel,long,Number of pixels along the polarization axis
+spherex.obscore,proposal_id,char,Proposal identifier
+spherex.obscore,energy_emband,char,"Energy band (Radio,Millimeter,Infrared,Optical,...)"
+spherex.obscore,position_timedependent,boolean,"Position is time-dependent (0=false, 1=true)"
+spherex.obscore,obs_intent,char,"Intended purpose of data (science, calibration)"
+spherex.obscore,algorithm_name,char,"Algorithm (e.g. mosaic, exposure)"
+spherex.obscore,facility_keywords,char,Telescope keywords formatted as a JSON string
+spherex.obscore,instrument_keywords,char,Instrument keywords formatted as a JSON string
+spherex.obscore,environment_photometric,boolean,"Conditions were photometric (0=false, 1=true)"
+spherex.obscore,proposal_project,char,Project that created/acquired the observation
+spherex.obscore,target_type,char,"Classification of intended target (object, field)"
+spherex.obscore,target_standard,boolean,"Intended target is a standard (0=false, 1=true)"
+spherex.obscore,target_moving,boolean,"Intended target is moving (0=false, 1=true)"
+spherex.obscore,target_keywords,char,Target keywords formatted as a JSON string
+spherex.obscore,proposal_pi,char,Proposal principal investigator
+spherex.obscore,access_estsize,long,Estimated size of the download at access_url
+spherex.obscore,o_ucd,char,"UCD of the observable (e.g. phot.flux.density, phot.count)"
+spherex.obscore,ipac_gid,int,Internal IRSA column:  group ID
+spherex.obscore,ipac_pub_date,char,Internal IRSA column: public release date
+spherex.obscore,pt,char,Internal IRSA column: Spatial index
+spherex.obscore,poly,char,Internal IRSA column: Spatial index
+spherex.observation,obsid,char,unique observation identifier: 32-bit UUID
+spherex.observation,collection,char,data collection this observation belongs to
+spherex.observation,observationid,char,unique observation identifier (human readable)
+spherex.observation,metarelease,char,metadata public release date
+spherex.observation,sequencenumber,int,sequence number of the observation
+spherex.observation,telescope_name,char,name of telescope used to acquire observation
+spherex.observation,type,char,"type of data, often from FITS OBSTYPE keyword, e.g. exposure, spectrum, object, dark"
+spherex.observation,intent,char,"intended purpose of data (one of: science, calibration)"
+spherex.observation,algorithm_name,char,"algorithm that defines the observation (e.g. exposure, coadd, cube)"
+spherex.observation,telescope_geolocationx,double,x component of geocentric location of telescope
+spherex.observation,telescope_geolocationy,double,y component of geocentric location of telescope
+spherex.observation,telescope_geolocationz,double,z component of geocentric location of telescope
+spherex.observation,telescope_keywords,char,telescope keywords (JSON of key/value pairs)
+spherex.observation,instrument_name,char,name of instrument used to acquire observation
+spherex.observation,instrument_keywords,char,instrument keywords (JSON of key/value pairs)
+spherex.observation,environment_seeing,double,atmospheric seeing (FWHM)
+spherex.observation,environment_humidity,double,humidity at telescope during observation
+spherex.observation,environment_elevation,double,elevation above horizon (0 to 90)
+spherex.observation,environment_tau,double,zenith optical depth
+spherex.observation,environment_wavelengthtau,double,wavelength at which Tau has been measured
+spherex.observation,environment_ambienttemp,double,ambient temperature telescope during observation
+spherex.observation,environment_photometric,boolean,"conditions were photometric (0=false, 1=true)"
+spherex.observation,proposal_id,char,collection-specific unique proposal identifier
+spherex.observation,proposal_pi,char,proposal principal investigator
+spherex.observation,proposal_project,char,project that created/acquired the observation
+spherex.observation,proposal_title,char,proposal title
+spherex.observation,proposal_keywords,char,proposal keywords (JSON of key/value pairs)
+spherex.observation,target_name,char,name of intended target
+spherex.observation,target_type,char,classification of intended target
+spherex.observation,target_redshift,double,redshift of intended target
+spherex.observation,target_standard,boolean,"intended target is a standard (0=false, 1=true)"
+spherex.observation,target_moving,boolean,flag for moving target
+spherex.observation,target_keywords,char,target keywords (JSON of key/value pairs)
+spherex.observation,targetposition_coordinates,char,coordiantes of the target position
+spherex.observation,targetposition_coordsys,char,coordinate system for target position
+spherex.observation,targetposition_equinox,double,equinox of target position coordinate system
+spherex.observation,requirements_flag,char,"flag describing satisfied proposal requirements (possible values: fail,null)"
+spherex.observation,ipac_gid,int,IRSA access control identifier: group ID
+spherex.observation,mission_id,int,IRSA access control identifier: mission ID
+spherex.observation,ipac_pub_date,char,public release date (UTC)
+spherex.observation,lastmodified,char,timestamp of last modification of this row
+spherex.plane,obsid,char,foreign key: caom.observation.obsid
+spherex.plane,planeid,char,unique plane identifier: 32-bit UUID
+spherex.plane,productid,char,name of this product
+spherex.plane,creatorid,char,unique creator identifier for this product
+spherex.plane,metarelease,char,date the metadata for a plane is public (UTC)
+spherex.plane,datarelease,char,public release date
+spherex.plane,calibrationlevel,short,"IVOA ObsCore calibration level   (-1,0,1,2,3,4)"
+spherex.plane,dataproducttype,char,IVOA ObsCore data product type + extensions
+spherex.plane,quality_flag,char,flag describing the data quality
+spherex.plane,metrics_sourcenumberdensity,double,number density of sources
+spherex.plane,metrics_background,double,background intensity
+spherex.plane,metrics_backgroundstddev,double,standard deviation in background
+spherex.plane,metrics_fluxdensitylimit,double,flux density limit where S:N=5 for point source
+spherex.plane,metrics_maglimit,double,AB magnitude limit where S:N=5 for point source
+spherex.plane,position_dimension_naxis1,long,dimensions (number of pixels) along one spatial axis
+spherex.plane,position_dimension_naxis2,long,dimensions (number of pixels) along other spatial axis
+spherex.plane,position_resolution,double,median spatial resolution (FWHM)
+spherex.plane,position_samplesize,double,median sample (pixel) size on spatial axes
+spherex.plane,position_timedependent,boolean,"flag indicating that the position is time-dependent (0=false, 1=true)"
+spherex.plane,energy_bounds_lower,double,lower bound on energy axis (barycentric wavelength)
+spherex.plane,energy_bounds_upper,double,upper bound on energy axis (barycentric wavelength)
+spherex.plane,energy_bounds_samples,double,detailed energy coverage (barycentric wavelength)
+spherex.plane,energy_emband,char,"comma-separated energy band names (e.g. Infrared, Optical)"
+spherex.plane,energy_dimension,long,dimension (number of pixels) along energy axis
+spherex.plane,energy_resolvingpower,double,median spectral resolving power (R)
+spherex.plane,energy_samplesize,double,median sample (pixel) size on energy axis
+spherex.plane,energy_bandpassname,char,collection-specific name for energy band (e.g. filter name)
+spherex.plane,time_bounds_lower,double,lower bound on time axis (Modified Julian Day)
+spherex.plane,time_bounds_upper,double,upper bound on time axis (Modified Julian Day)
+spherex.plane,time_bounds_samples,double,detailed time coverage (Modified Julian Day)
+spherex.plane,time_dimension,long,dimension (number of pixels) along time axis
+spherex.plane,time_resolution,double,median resolution on the time axis
+spherex.plane,time_samplesize,double,median sample (pixel) size on time axis
+spherex.plane,time_exposure,double,median exposure time per pixel
+spherex.plane,polarization_states,char,polarization letter codes - not populated at IRSA
+spherex.plane,polarization_dimension,long,number of samples (pixels) along polarization axis
+spherex.plane,provenance_name,char,name of the process that created this plane
+spherex.plane,provenance_reference,char,external reference (URL)
+spherex.plane,provenance_version,char,version of the process/software
+spherex.plane,provenance_project,char,responsible entity (e.g. person)
+spherex.plane,provenance_producer,char,responsible entity (e.g. person)
+spherex.plane,provenance_runid,char,responsible entity (e.g. person)
+spherex.plane,provenance_lastexecuted,char,date this process was last executed
+spherex.plane,provenance_keywords,char,provenance keywords (JSON of key/value pairs)
+spherex.plane,ipac_gid,int,IRSA access control identifier: group ID
+spherex.plane,mission_id,int,IRSA access control identifier: mission ID
+spherex.plane,poly,char,IRSA internal spatial index descriptor
+spherex.plane,pt,char,IRSA internal spatial index descriptor
+spherex.plane,ipac_pub_date,char,public release date (UTC)
+spherex.plane,lastmodified,char,timestamp of last modification of this row
+spherex.plane,obs_publisher_did,char,"IVOA ID for the dataset, assigned by the publisher (IRSA)"
+spherex.plane,energy_restwav,double,rest wavelength of target spectral feature (barycentric)
+spherex.plane,energy_transition_species,char,atom or molecule
+spherex.plane,energy_transition_transition,char,specific energy transition of species

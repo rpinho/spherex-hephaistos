@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "tractor",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,354.0110955738231,-9.333449242901176,0.006944444444444444)='t'",
+  "utc": "2026-12-10T12:46:58.428842+00:00",
+  "rows": 20,
+  "status": "ok",
+  "file": "catalogs/stage1/H_tractor.csv"
+}

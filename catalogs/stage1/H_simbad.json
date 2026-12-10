@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "simbad",
+  "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "query": "SELECT main_id,ra,dec,otype,rvz_redshift FROM basic WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',354.0110955738231,-9.333449242901176,0.006944444444444444))",
+  "utc": "2026-12-10T12:41:00.541207+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/H_simbad.csv"
+}

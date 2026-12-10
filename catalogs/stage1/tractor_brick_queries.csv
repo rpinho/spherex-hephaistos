@@ -1,0 +1,6 @@
+target,brick,url,rows,radius_arcsec
+F,0785m252,https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/078/tractor-0785m252.fits,42,25
+H,3540m092,https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/354/tractor-3540m092.fits,20,25
+I,1448p070,https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/144/tractor-1448p070.fits,15,25
+J,1279p147,https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/127/tractor-1279p147.fits,13,25
+NegCtrl_09,0781m247,https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/078/tractor-0781m247.fits,32,25

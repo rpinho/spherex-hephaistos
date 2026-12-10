@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "desi",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM desi_dr1.zpix WHERE q3c_radial_query(mean_fiber_ra,mean_fiber_dec,354.0110955738231,-9.333449242901176,0.005555555555555556)='t'",
+  "utc": "2026-12-10T12:49:53.588333+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/H_desi.csv"
+}

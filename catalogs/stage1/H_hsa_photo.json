@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "hsa_photo",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync",
+  "query": "SELECT * FROM observations.mv_v_v_hsa_esasky_photo_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',354.0110955738231,-9.333449242901176),fov)",
+  "utc": "2026-12-10T12:49:21.781058+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/H_hsa_photo.csv"
+}

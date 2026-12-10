@@ -1,0 +1,5 @@
+table_name,description
+allwise_p3as_mep,AllWISE Multiepoch Photometry Table
+allwise_p3am_cdd,AllWISE Atlas Image Inventory Table
+neowiser_p1bs_psd,NEOWISE-R Single Exposure (L1b) Source Table
+allsky_4band_p1bs_psd,WISE All-Sky Single Exposure (L1b) Source Table

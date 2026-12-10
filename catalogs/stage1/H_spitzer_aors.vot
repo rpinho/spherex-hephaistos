@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT * FROM spitzmastr WHERE 1=CONTAINS(POINT(&apos;ICRS&apos;,ra,dec),CIRCLE(&apos;ICRS&apos;,354.0110955738231,-9.333449242901176,0.16666666666666666))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" name="__row"/>
+   <FIELD datatype="int" ucd="meta.id" name="unique_id">
+    <DESCRIPTION>Unique Sequential Identification Number for Each Entry in Catalog</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Target Designation</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F5" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F5" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lon" precision="F5" name="lii">
+    <DESCRIPTION>Galactic Longitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lat" precision="F5" name="bii">
+    <DESCRIPTION>Galactic Latitude</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.PI" name="pi_lname">
+    <DESCRIPTION>Last Name of Principal Investigator</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.PI" name="pi_fname">
+    <DESCRIPTION>First Name of Principal Investigator</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="int" ucd="meta.id;obs" name="program_id">
+    <DESCRIPTION>Observation Program Identifier</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;obs" name="program_category">
+    <DESCRIPTION>Category of Observation Program: DDT, GO, GTO, Archive, Legacy, Theory</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;obs" name="program_name">
+    <DESCRIPTION>Name of Observation Program</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.title;obs" name="program_title">
+    <DESCRIPTION>Title of Observation Program</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;instr" name="aot">
+    <DESCRIPTION>Astronomical Observation Template Used for Observation</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="min" datatype="float" ucd="time.duration;obs" precision="F2" name="duration">
+    <DESCRIPTION>Duration of Observation (Minimum for Scheduled Observations) (minutes)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="d" datatype="double" ucd="time.start;obs" name="time">
+    <DESCRIPTION>Start Time of Observation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="int" ucd="meta.id;obs" name="aor_key">
+    <DESCRIPTION>Astronomical Observation Request Key</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;obs" name="aor_label">
+    <DESCRIPTION>Astronomical Observation Request Label</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code.status;obs" name="status">
+    <DESCRIPTION>Status of Observation: scheduled, observed</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" name="__x_ra_dec"/>
+   <FIELD datatype="double" name="__y_ra_dec"/>
+   <FIELD datatype="double" name="__z_ra_dec"/>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

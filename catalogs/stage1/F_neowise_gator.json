@@ -1,0 +1,18 @@
+{
+  "target": "F",
+  "archive": "neowise_gator",
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query",
+  "query": {
+    "catalog": "neowiser_p1bs_psd",
+    "spatial": "Cone",
+    "objstr": "78.44380700836723 -25.186533585125726",
+    "radius": 8,
+    "radunits": "arcsec",
+    "outfmt": 1,
+    "selcols": "ra,dec,scan_id,frame_num,mjd,w1mpro,w1sigmpro,w2mpro,w2sigmpro,w1snr,w2snr,cc_flags,qual_frame,qi_fact,saa_sep,moon_masked"
+  },
+  "utc": "2026-12-10T12:43:20.549724+00:00",
+  "rows": 393,
+  "status": "ok",
+  "file": "catalogs/stage1/F_neowise_gator.csv"
+}

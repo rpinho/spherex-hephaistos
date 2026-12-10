@@ -1,0 +1,15 @@
+{
+  "target": "F",
+  "archive": "racs_low",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "query": {
+    "-source": "J/PASA/38/58/catalog",
+    "-c": "78.44380700836723 -25.186533585125726",
+    "-c.rs": 30,
+    "-out.max": 1000,
+    "-out.all": 1
+  },
+  "utc": "2026-12-10T12:46:23.104858+00:00",
+  "status": "error",
+  "error": "FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-12-10T12:46:23\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FPASA%2F38%2F58%2Fcatalog&-c=78.44380700836723+-25.186533585125726&-c.rs=30&-out.max=1000&-out.all=1\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n#INFO\tError=Table or Catalog not found: J/PASA/38/58/catalog"
+}

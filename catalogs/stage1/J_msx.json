@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "msx",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM msxc6 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',128.06907553053787,14.705141763449225,0.011111111111111112))",
+  "utc": "2026-12-10T13:04:14.635619+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_msx.csv"
+}

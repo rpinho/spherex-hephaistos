@@ -1,0 +1,22 @@
+{
+  "target": "F",
+  "archive": "planck_cirrus",
+  "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits",
+  "query": {
+    "hips": "CDS/P/PLANCK/R3/HFI857",
+    "width": 96,
+    "height": 96,
+    "fov": 1,
+    "ra": 78.44380700836723,
+    "dec": -25.186533585125726,
+    "projection": "TAN",
+    "format": "fits"
+  },
+  "utc": "2026-12-10T12:40:37.366408+00:00",
+  "shape": [
+    96,
+    96
+  ],
+  "status": "ok",
+  "file": "catalogs/stage1/F_planck_cirrus.fits"
+}

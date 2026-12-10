@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "wise_cryo",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM allsky_4band_p1bs_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',128.06907553053787,14.705141763449225,0.002777777777777778))",
+  "utc": "2026-12-10T12:43:55.855359+00:00",
+  "rows": 27,
+  "status": "ok",
+  "file": "catalogs/stage1/J_wise_cryo.csv"
+}

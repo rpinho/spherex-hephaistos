@@ -1,0 +1,9 @@
+key,map,center,annulus_median,annulus_mad,contrast_mad,unit
+F,planck,1.366267,1.2374372,0.09435814,1.365327,native map units
+F,iras,1.761183,1.6557105,0.107253686,0.9833934,native map units
+H,planck,1.4317584,1.4114108,0.11009433,0.18481964,native map units
+H,iras,2.9088092,2.86579,0.08178965,0.5259748,native map units
+I,planck,1.8616264,1.8755219,0.17678069,-0.07860311,native map units
+I,iras,2.7471228,2.7858267,0.26737905,-0.144753,native map units
+J,planck,2.561283,2.2983522,0.15552068,1.6906489,native map units
+J,iras,3.281457,3.1212013,0.18472108,0.86755484,native map units

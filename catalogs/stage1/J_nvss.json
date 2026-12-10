@@ -1,0 +1,16 @@
+{
+  "target": "J",
+  "archive": "nvss",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "query": {
+    "-source": "VIII/65/nvss",
+    "-c": "128.06907553053787 14.705141763449225",
+    "-c.rs": 60,
+    "-out.max": 1000,
+    "-out.all": 1
+  },
+  "utc": "2026-12-10T12:44:31.806884+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_nvss.csv"
+}

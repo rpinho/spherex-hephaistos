@@ -1,0 +1,10 @@
+{
+  "target": "IRAS16329",
+  "archive": "ned",
+  "url": "https://ned.ipac.caltech.edu/tap/sync",
+  "query": "SELECT * FROM NEDTAP.objdir WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',246.8368449,82.7607835,0.0028))",
+  "utc": "2026-12-10T12:55:14.233918+00:00",
+  "rows": 2,
+  "status": "ok",
+  "file": "catalogs/stage1/IRAS16329_ned.csv"
+}

@@ -1,0 +1,22 @@
+{
+  "target": "I",
+  "archive": "iras_cirrus",
+  "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits",
+  "query": {
+    "hips": "ov-gso/P/IRIS/4",
+    "width": 96,
+    "height": 96,
+    "fov": 1,
+    "ra": 144.97633095420218,
+    "dec": 7.007734824807429,
+    "projection": "TAN",
+    "format": "fits"
+  },
+  "utc": "2026-12-10T12:43:51.633677+00:00",
+  "shape": [
+    96,
+    96
+  ],
+  "status": "ok",
+  "file": "catalogs/stage1/I_iras_cirrus.fits"
+}

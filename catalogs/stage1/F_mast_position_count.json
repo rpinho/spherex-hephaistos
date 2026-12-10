@@ -1,0 +1,13 @@
+{
+  "target": "F",
+  "archive": "mast_position_count",
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "query": {
+    "request": "{\"service\": \"Mast.Caom.Filtered.Position\", \"format\": \"json\", \"params\": {\"columns\": \"COUNT_BIG(*)\", \"filters\": [{\"paramName\": \"obs_collection\", \"values\": [\"JWST\"]}], \"position\": \"78.44380700836723, -25.186533585125726, 0.002777777777777778\"}}"
+  },
+  "utc": "2026-12-10T13:07:08.447828+00:00",
+  "matches": 0,
+  "rows": 1,
+  "status": "ok",
+  "file": "catalogs/stage1/F_mast_position_count.csv"
+}

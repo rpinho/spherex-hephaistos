@@ -1,0 +1,16 @@
+{
+  "target": "J",
+  "archive": "erass1",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "query": {
+    "-source": "J/A+A/682/A34/erass1-m",
+    "-c": "128.06907553053787 14.705141763449225",
+    "-c.rs": 45,
+    "-out.max": 1000,
+    "-out.all": 1
+  },
+  "utc": "2026-12-10T12:44:29.901785+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/J_erass1.csv"
+}

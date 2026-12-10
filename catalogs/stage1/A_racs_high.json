@@ -1,0 +1,10 @@
+{
+  "target": "A",
+  "archive": "racs_high",
+  "url": "https://casda.csiro.au/casda_vo_tools/tap/sync",
+  "query": "SELECT * FROM AS110.racs_high_sources_v01 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',191.30392101168403,-26.867613780256143,0.008333333333333333))",
+  "utc": "2026-12-10T12:31:53.573537+00:00",
+  "rows": 1,
+  "status": "ok",
+  "file": "catalogs/stage1/A_racs_high.csv"
+}

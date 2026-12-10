@@ -1,0 +1,10 @@
+{
+  "target": "D",
+  "archive": "jwst_footprints",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync",
+  "query": "SELECT * FROM observations.mv_v_jwst_obs_fdw WHERE 1=CONTAINS(POINT('ICRS',351.96371554693985,5.107252897790128),fov)",
+  "utc": "2026-12-10T12:49:08.051704+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/D_jwst_footprints.csv"
+}

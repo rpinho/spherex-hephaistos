@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-10T12:41:00 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-10T12:41:00	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F259%2F6dfgs&-c=354.0110955738231+-9.333449242901176&-c.rs=30&-out.max=1000&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=354.011096-09.333449,rs=30.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_7259
+#Name: VII/259
+#Title: 6dF galaxy survey final redshift release (Jones+, 2009)
+#INFO	ivoid=ivo://cds.vizier/vii/259	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/259	    IVOID of underlying data collection
+#INFO	creator=Jones D.H.	    First author or institution
+#INFO	cites=bibcode:2009MNRAS.399..683J	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/259	    Dataset landing page
+#INFO	publication_date=2017-12-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_259_6dfgs:
+#Name: VII/259/6dfgs
+#Title: The 6dF Galaxy Survey Redshift Catalogue Data Release 3 (final release)
+#Column	_r	(F5.2)	Distance from center (23 36 02.66-09 20 00.4)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	6dFGS	(a15)	Galaxy survey target ID (gHHMMSSs+DDMMSS)	[ucd=meta.id;meta.main]
+#Column	Nm	(I1)	Number of 6dFGS measurements (of any quality)	[ucd=meta.number]
+#Column	Nz	(I1)	Number of measurements used in final cz (of quality 3 or 4 only)	[ucd=meta.number]
+#Column	bJmag	(F5.2)	Recalibrated b_J_ magnitude (BMAG)	[ucd=phot.mag;em.opt.B]
+#Column	PrID	(I3)	Programme ID number (PROGID in database)	[ucd=meta.bib]
+#Column	rFmag	(F5.2)	Recalibrated r_F_ magnitude (RMAG)	[ucd=phot.mag;em.opt.R]
+#Column	S/G	(I1)	[0/4] SuperCOSMOS star/galaxy classifier: 1=galaxy, 2=star, 3=unclassifiable, 4=noise	[ucd=meta.id]
+#Column	f_cz	(I2)	Comparison flags between z measurements (2)	[ucd=meta.code]
+#Column	cz	(I7)	Best available combined recession velocity cz	[ucd=phys.veloc;meta.modelled]
+#Column	e_cz	(I3)	Combined uncertainty in cz (3)	[ucd=stat.error]
+#Column	r_cz	(I3)	Code identifying source of redshift (4)	[ucd=meta.ref;pos.frame]
+#Column	q_cz	(I1)	Best redshift quality value available (5)	[ucd=meta.code.qual]
+#Column	AV	(F5.2)	Galactic extinction in V magnitudes (from Schlegel et al., 1998ApJ...500..525S)	[ucd=phys.absorption.gal]
+#Column	w	(I1)	Original weight source had for first round of fibre allocation	[ucd=stat.weight;phys.atmol.weight]
+#Column	Target	(I6)	[2/179260] TARGETID number in 6dFGS database	[ucd=meta.id]
+#Column	Template	(a9)	Template code(s) (6)	[ucd=stat.fit.param]
+#Column	SpecID	(a29)	SPECID values of redshifts contributing to the final combined redshift	[ucd=meta.id;meta.file]
+#Column	Sp	(A2)	show the spectrum (if existing) and thumbnails of associated target	[ucd=meta.ref.url]
+#Column	Obs	(A3)	show the parameters of the spectra available for this target	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=]
+#Column	RAJ2000	(A11)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]

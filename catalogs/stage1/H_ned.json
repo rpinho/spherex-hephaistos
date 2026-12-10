@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "ned",
+  "url": "https://ned.ipac.caltech.edu/tap/sync",
+  "query": "SELECT * FROM NEDTAP.objdir WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',354.0110955738231,-9.333449242901176,0.006944444444444444))",
+  "utc": "2026-12-10T12:41:00.611360+00:00",
+  "rows": 8,
+  "status": "ok",
+  "file": "catalogs/stage1/H_ned.csv"
+}

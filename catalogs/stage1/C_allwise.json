@@ -1,0 +1,10 @@
+{
+  "target": "C",
+  "archive": "allwise",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',74.0127523931848,-74.17060702519393,0.03333333333333333))",
+  "utc": "2026-12-10T12:32:06.376115+00:00",
+  "rows": 102,
+  "status": "ok",
+  "file": "catalogs/stage1/C_allwise.csv"
+}

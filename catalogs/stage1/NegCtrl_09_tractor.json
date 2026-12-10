@@ -1,0 +1,10 @@
+{
+  "target": "NegCtrl_09",
+  "archive": "tractor",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,78.30732355608318,-24.810520991532258,0.006944444444444444)='t'",
+  "utc": "2026-12-10T12:57:37.580935+00:00",
+  "rows": 32,
+  "status": "ok",
+  "file": "catalogs/stage1/NegCtrl_09_tractor.csv"
+}

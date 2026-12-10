@@ -1,0 +1,10 @@
+{
+  "target": "A",
+  "archive": "racs_epochs",
+  "url": "https://casda.csiro.au/casda_vo_tools/tap/sync",
+  "query": "SELECT DISTINCT target_name,obs_id,t_min,t_max,em_min,em_max FROM ivoa.obscore WHERE target_name IN ('RACS_1240-25','RACS_1236-28')",
+  "utc": "2026-12-10T12:34:42.708649+00:00",
+  "rows": 8,
+  "status": "ok",
+  "file": "catalogs/stage1/A_racs_epochs.csv"
+}

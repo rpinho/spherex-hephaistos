@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "spitzer_aors",
+  "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync",
+  "query": "SELECT * FROM spitzmastr WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',354.0110955738231,-9.333449242901176,0.16666666666666666))",
+  "utc": "2026-12-10T12:49:24.023246+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/H_spitzer_aors.csv"
+}

@@ -1,0 +1,10 @@
+{
+  "target": "F",
+  "archive": "field",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT designation,ra,dec,cc_flags,ext_flg,nb,w1snr,w1sat,w1mpro,w2snr,w2sat,w2mpro,w3snr,w3sat,w3mpro,w4snr,w4sat,w4mpro FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',78.44380700836723,-25.186533585125726,0.75))",
+  "utc": "2026-12-10T12:34:48.691857+00:00",
+  "rows": 29707,
+  "status": "ok",
+  "file": "catalogs/stage1/F_field.csv"
+}

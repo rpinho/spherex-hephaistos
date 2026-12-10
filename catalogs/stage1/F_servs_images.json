@@ -1,0 +1,10 @@
+{
+  "target": "F",
+  "archive": "servs_images",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM spitzer.servs_images WHERE 1=CONTAINS(POINT('ICRS',78.44380700836723,-25.186533585125726),poly) ",
+  "utc": "2026-12-10T12:37:51.379066+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_servs_images.csv"
+}

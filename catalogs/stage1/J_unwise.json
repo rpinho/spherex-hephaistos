@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "unwise",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM unwise_dr1.object WHERE q3c_radial_query(ra,dec,128.06907553053787,14.705141763449225,0.005555555555555556)='t'",
+  "utc": "2026-12-10T12:57:32.060784+00:00",
+  "rows": 4,
+  "status": "ok",
+  "file": "catalogs/stage1/J_unwise.csv"
+}

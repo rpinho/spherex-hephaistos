@@ -1,0 +1,1 @@
+name,ra,dec,epos,xpos,pospa,nscan,b1,q_b1,e_b1,b1snim,b1snpsx,o_b1,b1var,b2,q_b2,e_b2,b2snim,b2snpsx,o_b2,b2var,a,q_a,e_a,asnim,asnpsx,o_a,avar,c,q_c,e_c,csnim,csnpsx,o_c,cvar,d,q_d,e_d,dsnim,dsnpsx,o_d,dvar,e,q_e,e_e,esnim,esnpsx,o_e,evar,varb1,varb2,vara,varc,vard,vare,confb1,confb2,confa,confc,confd,confe,relb1,relb2,rela,relc,reld,rele,x,y,z,spt_ind,cntr

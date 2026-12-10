@@ -1,0 +1,16 @@
+{
+  "target": "F",
+  "archive": "viking",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "query": {
+    "-source": "II/343/viking2",
+    "-c": "78.44380700836723 -25.186533585125726",
+    "-c.rs": 20,
+    "-out.max": 1000,
+    "-out.all": 1
+  },
+  "utc": "2026-12-10T12:39:59.670088+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_viking.csv"
+}

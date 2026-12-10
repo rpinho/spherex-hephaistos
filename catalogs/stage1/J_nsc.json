@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "nsc",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM nsc_dr2.object WHERE q3c_radial_query(ra,dec,128.06907553053787,14.705141763449225,0.005555555555555556)='t'",
+  "utc": "2026-12-10T12:57:34.900488+00:00",
+  "rows": 10,
+  "status": "ok",
+  "file": "catalogs/stage1/J_nsc.csv"
+}

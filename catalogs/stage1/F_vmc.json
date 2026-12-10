@@ -1,0 +1,10 @@
+{
+  "target": "F",
+  "archive": "vmc",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM vmc_dr7.source WHERE q3c_radial_query(ra,dec,78.44380700836723,-25.186533585125726,0.005555555555555556)='t'",
+  "utc": "2026-12-10T12:45:55.807028+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/F_vmc.csv"
+}

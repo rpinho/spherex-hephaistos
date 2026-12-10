@@ -1,0 +1,10 @@
+{
+  "target": "I",
+  "archive": "vhs",
+  "url": "https://datalab.noirlab.edu/tap/sync",
+  "query": "SELECT * FROM vhs_dr5.vhs_cat_v3 WHERE q3c_radial_query(ra2000,dec2000,144.97633095420218,7.007734824807429,0.005555555555555556)='t'",
+  "utc": "2026-12-10T12:49:55.708262+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/I_vhs.csv"
+}

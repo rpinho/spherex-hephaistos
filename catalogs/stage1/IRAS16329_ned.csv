@@ -1,0 +1,3 @@
+prefname,ra,dec,uncmaja,uncmina,uncposa,gallon,gallat,pos_bibcode,prefphytype,z,zunc,z_bibcode,zflag,n_crosref,n_notes,n_gphot,n_posd,n_zdf,n_ddf,n_dist,n_class,n_images,n_spectra,objid,type_key
+"WISEA J162720.84+824538.8",246.8368449,82.7607835,0.102,0.099,90.0,116.087510252971,31.2187987785408,"2013wise.rept....1C","G",0.0392,4.0E-4,"2011MNRAS.412.2433C","UUN",11,0,31,7,2,2,0,0,2,0,119482,55
+"GALEXASC J162721.52+824540.5",246.839670763186,82.7612605683,1.26511,1.26511,0.0,116.08774937426,31.2181534931183,"2012GASC..C...0000S",,,,,,1,0,4,1,0,0,0,0,0,0,196363111,

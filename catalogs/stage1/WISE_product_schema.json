@@ -1,0 +1,10 @@
+{
+  "target": "WISE",
+  "archive": "product_schema",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT table_name,description FROM tap_schema.tables WHERE table_name LIKE '%p3al_ep%' OR table_name IN ('allwise_p3am_cdd','allwise_p3as_mep','allsky_4band_p1bs_psd','neowiser_p1bs_psd')",
+  "utc": "2026-12-10T12:55:00.841191+00:00",
+  "rows": 4,
+  "status": "ok",
+  "file": "catalogs/stage1/WISE_product_schema.csv"
+}

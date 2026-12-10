@@ -1,0 +1,10 @@
+{
+  "target": "I",
+  "archive": "akari_fis",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM akari_fis WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',144.97633095420218,7.007734824807429,0.025))",
+  "utc": "2026-12-10T12:42:19.700454+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/I_akari_fis.csv"
+}

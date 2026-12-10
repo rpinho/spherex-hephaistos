@@ -1,0 +1,10 @@
+{
+  "target": "H",
+  "archive": "pacs160",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM ppsc_160 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',354.0110955738231,-9.333449242901176,0.011111111111111112))",
+  "utc": "2026-12-10T13:03:27.006620+00:00",
+  "rows": 0,
+  "status": "ok",
+  "file": "catalogs/stage1/H_pacs160.csv"
+}

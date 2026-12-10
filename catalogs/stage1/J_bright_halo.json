@@ -1,0 +1,10 @@
+{
+  "target": "J",
+  "archive": "bright_halo",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT designation,ra,dec,w1mpro,w2mpro,w3mpro,w4mpro,cc_flags FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',128.06907553053787,14.705141763449225,0.25)) AND (w1mpro<8 OR w2mpro<7 OR w3mpro<4 OR w4mpro<1)",
+  "utc": "2026-12-10T12:44:40.723512+00:00",
+  "rows": 3,
+  "status": "ok",
+  "file": "catalogs/stage1/J_bright_halo.csv"
+}

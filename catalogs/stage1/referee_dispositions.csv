@@ -1,0 +1,15 @@
+finding,severity,disposition,primary_evidence
+1,blocker,Separate short-wave tests from cold W3/W4 emission and state target-specific outcomes,REPORT_SPHEREX_HEPHAISTOS.md
+2,blocker,Withdraw F attribution after independent-sky and orientation controls,catalogs/stage1/F_psf_trials.csv
+3,blocker,Withdraw I attribution and retain signed Tractor fluxes and stellar colors,catalogs/stage1/field_forced_photometry.csv
+4,major,Use radio scan midpoints and SPHEREx epoch and include differential astrometric floor,catalogs/stage1/A_epoch_offsets.csv
+5,major,Separate positional priors from blind diagnostics and document published MIRI photometry,REPORT_SPHEREX_HEPHAISTOS.md
+6,major,Run all controls and calibrate scores including expanded-grid and near-prior sensitivity for IRAS,centroids/dipole_free_d46_test.csv
+7,major,Archive DR10 around negative control 09 and withdraw the sentinel identification,catalogs/stage1/NegCtrl_09_tractor_brick.csv
+8,major,Report zero and fitted extinction and identify empirical-template mismatch,master_summary_table.csv
+9,major,Correct radio ranges and attribution and distinguish MIRI measurements from WISE prior positions,REPORT_SPHEREX_HEPHAISTOS.md
+10,major,Rebuild all summaries on specified grids and censor invalid differentials,centroids/G_summary.json
+11,minor,Use common band edges and report negative signed fluxes and inflated errors,catalogs/stage1/companion_bands.csv
+12,minor,Verify B bins and frames and DSC/UCA and FGK row count and AllWISE flags,09_verify_stage1.py
+13,minor,Use band epochs and measured elliptical PSFs and empirical correlated-sky tests,catalogs/stage1/F_psf_summary.csv
+14,minor,Generate relative report and plots from published tables and verify by rendering,07_make_figures.py
