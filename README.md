@@ -1,5 +1,7 @@
 # Project Hephaistos: SPHEREx Spectrophotometry and Multi-Archive Vetting
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075224.svg)](https://doi.org/10.5281/zenodo.25075224)
+
 NASA SPHEREx DR1/QR3 (0.75-5.0 um) forced-ePSF spectrophotometry, sub-pixel chromatic astrometry, and 293 archival catalog/image queries vetting all 10 Project Hephaistos M-dwarf Dyson-sphere candidates (A-G primary sample; H-J secondary sample) against 10 Gaia DR4 M-dwarf negative controls and 3 positive controls.
 
 See [REPORT_SPHEREX_HEPHAISTOS.md](REPORT_SPHEREX_HEPHAISTOS.md) for the complete analysis, tables, provenance, and caveats.
@@ -65,3 +67,7 @@ To re-fetch raw SPHEREx cutouts, WISE tiles, Legacy DR10 Tractor bricks, and arc
 ```bash
 sh stage1_run.sh --archives
 ```
+
+## Citation
+
+> Pinho, R. (2026). *Project Hephaistos: NASA SPHEREx 0.75-5.0 um Spectrophotometry and Multi-Archive Vetting* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25075224 (Concept DOI: https://doi.org/10.5281/zenodo.25075223)
