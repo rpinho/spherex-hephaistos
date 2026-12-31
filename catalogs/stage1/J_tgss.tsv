@@ -1,14 +1,14 @@
 #
 #   VizieR Astronomical Server vizier.cfa.harvard.edu
 #    Date: 2026-12-10T12:44:32 [V7.6.1]
-#   In case of problem, please report to:	cds-question@unistra.fr
+#   In case of problem, please report to:	[redacted]
 #
 #
 #Coosys	J2000:	eq_FK5 J2000
 #INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
 #INFO	request_date=2026-12-10T12:44:32	  Query execution date
 #INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F598%2FA78%2Ftable3&-c=128.06907553053787+14.705141763449225&-c.rs=60&-out.max=1000&-out.all=1	  Full request URL
-#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	contact=[redacted]	  Email or URL to contact publisher
 #INFO	server_software=VizieR/7.6.1	  Software version
 #INFO	publisher=CDS	  Data centre that produced the VOTable
 #INFO	-c=128.069076+14.705142,rs=60.	
